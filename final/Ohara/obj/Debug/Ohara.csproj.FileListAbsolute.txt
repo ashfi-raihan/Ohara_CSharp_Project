@@ -1,0 +1,140 @@
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\bin\Debug\Ohara.exe.config
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\bin\Debug\Ohara.exe
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\bin\Debug\Ohara.pdb
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.csproj.AssemblyReference.cache
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.BookManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.Properties.Resources.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.csproj.GenerateResource.cache
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.exe
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.pdb
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.exe.config
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.template.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.EmployeeManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.CustomerManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.AvailableBookPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.AdminHomePage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.EmployeeHomePage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.RegistrationPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.BorrowRequestPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.BuyPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.ReturnBookPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.LoginPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\RegistrationPage.UserInfoManager.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.BorrowHistryPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.EmployeeBookManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.EmployeeBorrowHistryPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.LoginBasic.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\Practice\Ohara\Ohara\obj\Debug\Ohara.BuyHistoryPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\bin\Debug\Ohara.exe.config
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\bin\Debug\Ohara.exe
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\bin\Debug\Ohara.pdb
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.exe.config
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.AdminHomePage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.AvailableBookPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.BorrowHistryPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.BorrowRequestPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.BuyHistoryPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.BuyPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.CustomerManagementPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.EmployeeBookManagementPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.EmployeeBorrowHistryPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.EmployeeHomePage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.EmployeeManagementPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.BookManagementPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.LoginBasic.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.LoginPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.Properties.Resources.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.RegistrationPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.ReturnBookPage.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.template.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\RegistrationPage.UserInfoManager.resources
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.exe
+C:\Users\Admin\Downloads\Ohara_Update10_Menu 1\Ohara\obj\Debug\Ohara.pdb
+C:\Users\HP\Desktop\final\Ohara\bin\Debug\Ohara.exe.config
+C:\Users\HP\Desktop\final\Ohara\bin\Debug\Ohara.exe
+C:\Users\HP\Desktop\final\Ohara\bin\Debug\Ohara.pdb
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.exe.config
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.AdminHomePage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.AvailableBookPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.BorrowHistryPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.BorrowRequestPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.BuyHistoryPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.BuyPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.CustomerManagementPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.EmployeeBookManagementPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.EmployeeBorrowHistryPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.EmployeeHomePage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.EmployeeManagementPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.BookManagementPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.LoginBasic.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.LoginPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.Properties.Resources.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.RegistrationPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.ReturnBookPage.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.template.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\RegistrationPage.UserInfoManager.resources
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.exe
+C:\Users\HP\Desktop\final\Ohara\obj\Debug\Ohara.pdb
+C:\Users\HP\Desktop\C#\final\Ohara\bin\Debug\Ohara.exe.config
+C:\Users\HP\Desktop\C#\final\Ohara\bin\Debug\Ohara.exe
+C:\Users\HP\Desktop\C#\final\Ohara\bin\Debug\Ohara.pdb
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.exe.config
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.AdminHomePage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.AvailableBookPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.BorrowHistryPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.BorrowRequestPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.BuyHistoryPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.BuyPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.CustomerManagementPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.EmployeeBookManagementPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.EmployeeBorrowHistryPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.EmployeeHomePage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.EmployeeManagementPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.BookManagementPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.LoginBasic.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.LoginPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.Properties.Resources.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.RegistrationPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.ReturnBookPage.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.template.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\RegistrationPage.UserInfoManager.resources
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.exe
+C:\Users\HP\Desktop\C#\final\Ohara\obj\Debug\Ohara.pdb
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\bin\Debug\Ohara.exe.config
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\bin\Debug\Ohara.exe
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\bin\Debug\Ohara.pdb
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.csproj.AssemblyReference.cache
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.exe.config
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.AdminHomePage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.AvailableBookPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.BorrowHistryPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.BorrowRequestPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.BuyHistoryPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.BuyPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.CustomerManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.EmployeeBookManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.EmployeeBorrowHistryPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.EmployeeHomePage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.EmployeeManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.BookManagementPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.LoginBasic.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.LoginPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.Properties.Resources.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.RegistrationPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.ReturnBookPage.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.template.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\RegistrationPage.UserInfoManager.resources
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.csproj.GenerateResource.cache
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.exe
+C:\Users\HP\OneDrive - American International University-Bangladesh\Programming Langs\C#\final\Ohara\obj\Debug\Ohara.pdb

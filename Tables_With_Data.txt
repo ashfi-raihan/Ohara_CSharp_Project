@@ -1,0 +1,182 @@
+USE [Ohara]
+GO
+/****** Object:  Table [dbo].[BookInfo]    Script Date: 1/25/2026 10:17:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[BookInfo](
+	[ID] [int] IDENTITY(201,1) NOT NULL,
+	[Title] [nvarchar](50) NOT NULL,
+	[Author] [nvarchar](50) NOT NULL,
+	[Quantity] [int] NOT NULL,
+	[Issued_Date] [datetime] NOT NULL,
+	[Price] [int] NOT NULL,
+	[Rating] [float] NOT NULL,
+ CONSTRAINT [PK_BookInfo] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[BorrowList]    Script Date: 1/25/2026 10:17:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[BorrowList](
+	[ID] [int] IDENTITY(501,1) NOT NULL,
+	[BorrowDate] [datetime] NOT NULL,
+	[ReturnDate] [datetime] NOT NULL,
+	[BookID] [int] NOT NULL,
+	[BookTitle] [nvarchar](50) NOT NULL,
+	[BookAuthor] [nvarchar](50) NOT NULL,
+	[CustomerID] [int] NOT NULL,
+	[CustomerName] [nvarchar](50) NOT NULL,
+	[CustomerPhone] [nvarchar](50) NOT NULL,
+ CONSTRAINT [PK_BorrowList] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[BuyList]    Script Date: 1/25/2026 10:17:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[BuyList](
+	[ID] [int] IDENTITY(601,1) NOT NULL,
+	[BookID] [int] NOT NULL,
+	[BookTitle] [nvarchar](50) NOT NULL,
+	[BookAuthor] [nvarchar](50) NOT NULL,
+	[CustomerID] [int] NOT NULL,
+	[CustomerName] [nvarchar](50) NOT NULL,
+	[CustomerPhone] [nvarchar](50) NOT NULL,
+	[Status] [nvarchar](50) NOT NULL,
+	[TransectionID] [nvarchar](50) NULL,
+	[PaymentMethod] [nvarchar](50) NULL,
+ CONSTRAINT [PK_BuyList] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[CustomerInfoDb]    Script Date: 1/25/2026 10:17:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[CustomerInfoDb](
+	[ID] [int] IDENTITY(401,1) NOT NULL,
+	[FullName] [nvarchar](50) NOT NULL,
+	[Phone] [nvarchar](50) NOT NULL,
+	[Password] [nvarchar](50) NOT NULL,
+	[Address] [nvarchar](50) NULL,
+	[Enrollment_Date] [datetime] NOT NULL,
+ CONSTRAINT [PK_CustomerInfoDb] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[EmployeeInfo]    Script Date: 1/25/2026 10:17:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[EmployeeInfo](
+	[ID] [int] IDENTITY(301,1) NOT NULL,
+	[Name] [nvarchar](50) NOT NULL,
+	[Password] [nvarchar](50) NOT NULL,
+	[Phone] [nvarchar](50) NOT NULL,
+	[Email] [nvarchar](50) NULL,
+	[Salary] [float] NOT NULL,
+	[Designation] [nvarchar](50) NOT NULL,
+	[Joining_Date] [datetime] NULL,
+ CONSTRAINT [PK_EmployeeInfo] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[UserInfo]    Script Date: 1/25/2026 10:17:52 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[UserInfo](
+	[ID] [int] IDENTITY(1,1) NOT NULL,
+	[UserName] [nvarchar](50) NOT NULL,
+	[Password] [nvarchar](50) NOT NULL,
+	[UserStatus] [nvarchar](50) NOT NULL,
+ CONSTRAINT [PK_UserInfo] PRIMARY KEY CLUSTERED 
+(
+	[ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+SET IDENTITY_INSERT [dbo].[BookInfo] ON 
+GO
+INSERT [dbo].[BookInfo] ([ID], [Title], [Author], [Quantity], [Issued_Date], [Price], [Rating]) VALUES (203, N'Tale of Fire and Ice', N'George R. R. Martin', 20, CAST(N'2026-01-21T23:11:01.000' AS DateTime), 25000, 9.8)
+GO
+INSERT [dbo].[BookInfo] ([ID], [Title], [Author], [Quantity], [Issued_Date], [Price], [Rating]) VALUES (204, N'Deadly Hollows', N'RK Rollings ', 30, CAST(N'2026-01-21T14:57:18.000' AS DateTime), 19000, 9.3)
+GO
+SET IDENTITY_INSERT [dbo].[BookInfo] OFF
+GO
+SET IDENTITY_INSERT [dbo].[BuyList] ON 
+GO
+INSERT [dbo].[BuyList] ([ID], [BookID], [BookTitle], [BookAuthor], [CustomerID], [CustomerName], [CustomerPhone], [Status], [TransectionID], [PaymentMethod]) VALUES (601, 203, N'Tale of Fire and Ice', N'George R. R. Martin', 404, N'Akbar', N'01711112222', N'Paid', N'sss', N'Card')
+GO
+INSERT [dbo].[BuyList] ([ID], [BookID], [BookTitle], [BookAuthor], [CustomerID], [CustomerName], [CustomerPhone], [Status], [TransectionID], [PaymentMethod]) VALUES (603, 203, N'Tale of Fire and Ice', N'George R. R. Martin', 404, N'Akbar', N'01711112222', N'Paid', N'uuuu', N'Card')
+GO
+INSERT [dbo].[BuyList] ([ID], [BookID], [BookTitle], [BookAuthor], [CustomerID], [CustomerName], [CustomerPhone], [Status], [TransectionID], [PaymentMethod]) VALUES (604, 204, N'Deadly Hollows', N'RK Rollings ', 410, N'Sakib', N'3333333', N'Paid', N'yyyy', N'Rocket')
+GO
+INSERT [dbo].[BuyList] ([ID], [BookID], [BookTitle], [BookAuthor], [CustomerID], [CustomerName], [CustomerPhone], [Status], [TransectionID], [PaymentMethod]) VALUES (605, 203, N'Tale of Fire and Ice', N'George R. R. Martin', 410, N'Sakib', N'3333333', N'Paid', N'dfgh', N'Rocket')
+GO
+INSERT [dbo].[BuyList] ([ID], [BookID], [BookTitle], [BookAuthor], [CustomerID], [CustomerName], [CustomerPhone], [Status], [TransectionID], [PaymentMethod]) VALUES (606, 204, N'Deadly Hollows', N'RK Rollings ', 410, N'Sakib', N'3333333', N'Unpaid', NULL, NULL)
+GO
+SET IDENTITY_INSERT [dbo].[BuyList] OFF
+GO
+SET IDENTITY_INSERT [dbo].[CustomerInfoDb] ON 
+GO
+INSERT [dbo].[CustomerInfoDb] ([ID], [FullName], [Phone], [Password], [Address], [Enrollment_Date]) VALUES (404, N'Akbar', N'01711112222', N'aa', N'Mughal Saltanat', CAST(N'2026-01-14T00:00:00.000' AS DateTime))
+GO
+INSERT [dbo].[CustomerInfoDb] ([ID], [FullName], [Phone], [Password], [Address], [Enrollment_Date]) VALUES (405, N'Hitler', N'01744445555', N'111', N'Germany', CAST(N'2026-01-13T00:00:00.000' AS DateTime))
+GO
+INSERT [dbo].[CustomerInfoDb] ([ID], [FullName], [Phone], [Password], [Address], [Enrollment_Date]) VALUES (406, N'Luffy', N'01744455566678', N'123', N'Laugh Tale', CAST(N'2026-01-15T00:00:00.000' AS DateTime))
+GO
+INSERT [dbo].[CustomerInfoDb] ([ID], [FullName], [Phone], [Password], [Address], [Enrollment_Date]) VALUES (408, N'A', N'123456', N'aa', N'uttara', CAST(N'2026-01-22T00:00:00.000' AS DateTime))
+GO
+INSERT [dbo].[CustomerInfoDb] ([ID], [FullName], [Phone], [Password], [Address], [Enrollment_Date]) VALUES (409, N'Rohan', N'5555555555', N'123', N'ddddddd', CAST(N'2026-01-13T00:00:00.000' AS DateTime))
+GO
+INSERT [dbo].[CustomerInfoDb] ([ID], [FullName], [Phone], [Password], [Address], [Enrollment_Date]) VALUES (410, N'Sakib', N'3333333', N'ab', N'33', CAST(N'2026-01-13T00:00:00.000' AS DateTime))
+GO
+INSERT [dbo].[CustomerInfoDb] ([ID], [FullName], [Phone], [Password], [Address], [Enrollment_Date]) VALUES (411, N'Ali', N'22222', N'333', N'11', CAST(N'2026-01-13T00:00:00.000' AS DateTime))
+GO
+SET IDENTITY_INSERT [dbo].[CustomerInfoDb] OFF
+GO
+SET IDENTITY_INSERT [dbo].[EmployeeInfo] ON 
+GO
+INSERT [dbo].[EmployeeInfo] ([ID], [Name], [Password], [Phone], [Email], [Salary], [Designation], [Joining_Date]) VALUES (301, N'Rohan', N'123', N'123445555', N'gfcc', 1200, N'hhhh', CAST(N'2026-01-23T01:05:47.000' AS DateTime))
+GO
+SET IDENTITY_INSERT [dbo].[EmployeeInfo] OFF
+GO
+SET IDENTITY_INSERT [dbo].[UserInfo] ON 
+GO
+INSERT [dbo].[UserInfo] ([ID], [UserName], [Password], [UserStatus]) VALUES (1, N'Admin', N'123', N'Admin')
+GO
+INSERT [dbo].[UserInfo] ([ID], [UserName], [Password], [UserStatus]) VALUES (2, N'Rohan', N'12', N'Employee')
+GO
+INSERT [dbo].[UserInfo] ([ID], [UserName], [Password], [UserStatus]) VALUES (3, N'Ali', N'333', N'Customer')
+GO
+INSERT [dbo].[UserInfo] ([ID], [UserName], [Password], [UserStatus]) VALUES (4, N'Sakib', N'ab', N'Customer')
+GO
+INSERT [dbo].[UserInfo] ([ID], [UserName], [Password], [UserStatus]) VALUES (5, N'aa', N'aaa', N'Customer')
+GO
+INSERT [dbo].[UserInfo] ([ID], [UserName], [Password], [UserStatus]) VALUES (6, N'Luffy', N'11', N'Customer')
+GO
+INSERT [dbo].[UserInfo] ([ID], [UserName], [Password], [UserStatus]) VALUES (7, N'aa', N'11', N'Customer')
+GO
+SET IDENTITY_INSERT [dbo].[UserInfo] OFF
+GO

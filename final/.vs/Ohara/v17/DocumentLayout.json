@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|c:\\users\\hp\\onedrive - american international university-bangladesh\\programming langs\\c#\\final\\ohara\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|solutionrelative:ohara\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|c:\\users\\hp\\onedrive - american international university-bangladesh\\programming langs\\c#\\final\\ohara\\employeebookmanagementpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|solutionrelative:ohara\\employeebookmanagementpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|c:\\users\\hp\\onedrive - american international university-bangladesh\\programming langs\\c#\\final\\ohara\\buypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|solutionrelative:ohara\\buypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|c:\\users\\hp\\onedrive - american international university-bangladesh\\programming langs\\c#\\final\\ohara\\employeebookmanagementpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|solutionrelative:ohara\\employeebookmanagementpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|c:\\users\\hp\\onedrive - american international university-bangladesh\\programming langs\\c#\\final\\ohara\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE3B50B9-817B-4857-B01B-524AAEAFB0ED}|Ohara\\Ohara.csproj|solutionrelative:ohara\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\DbHelper.cs",
+              "RelativeDocumentMoniker": "Ohara\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\DbHelper.cs",
+              "RelativeToolTip": "Ohara\\DbHelper.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwBYAAAC/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T18:05:04.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeBookManagementPage.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\EmployeeBookManagementPage.cs",
+              "RelativeDocumentMoniker": "Ohara\\EmployeeBookManagementPage.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\EmployeeBookManagementPage.cs",
+              "RelativeToolTip": "Ohara\\EmployeeBookManagementPage.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAQwCwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T18:02:36.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeBookManagementPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\EmployeeBookManagementPage.cs",
+              "RelativeDocumentMoniker": "Ohara\\EmployeeBookManagementPage.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\EmployeeBookManagementPage.cs [Design]",
+              "RelativeToolTip": "Ohara\\EmployeeBookManagementPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T18:02:34.414Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BuyPage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\BuyPage.cs",
+              "RelativeDocumentMoniker": "Ohara\\BuyPage.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\BuyPage.cs [Design]",
+              "RelativeToolTip": "Ohara\\BuyPage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T18:02:28.486Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\Program.cs",
+              "RelativeDocumentMoniker": "Ohara\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\OneDrive - American International University-Bangladesh\\Programming Langs\\C#\\final\\Ohara\\Program.cs",
+              "RelativeToolTip": "Ohara\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAmpmZmZkdwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T18:48:45.715Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
